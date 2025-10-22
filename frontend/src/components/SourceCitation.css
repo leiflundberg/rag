@@ -1,0 +1,64 @@
+.source-citation {
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background: var(--bg-secondary);
+  border-radius: 6px;
+  border-left: 3px solid var(--success);
+}
+
+.source-citation:last-child {
+  margin-bottom: 0;
+}
+
+.source-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.source-document {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.source-page {
+  color: var(--text-secondary);
+}
+
+.source-score {
+  margin-left: auto;
+  padding: 0.25rem 0.5rem;
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: var(--success);
+}
+
+.source-section {
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.source-snippet {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .source-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .source-score {
+    margin-left: 0;
+  }
+}

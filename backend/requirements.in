@@ -1,0 +1,30 @@
+# Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# PDF Processing
+docling>=2.20.0
+pdfplumber>=0.11.0
+pypdf>=5.1.0
+
+# Text Processing
+langchain>=0.3.14
+langchain-text-splitters>=0.3.4
+tiktoken>=0.8.0
+nltk>=3.9.0
+
+# Vector Database
+pymilvus>=2.4.0
+
+# LLM Integration
+ollama>=0.4.5
+httpx  # Let ollama define the compatible version
+
+# Utilities
+numpy>=2.2.0
+pandas>=2.2.0
+python-dotenv>=1.0.0
+loguru>=0.7.0
